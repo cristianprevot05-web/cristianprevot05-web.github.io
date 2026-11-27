@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cristian Prevot</title>
+  <meta name="description" content="Monitoro a rede de um provedor e escrevo as ferramentas que faltam: a Central de Comunicados, os painéis de monitoramento no Grafana e a Sofia, agente de IA do suporte.">
+  <meta name="theme-color" content="#f3efe6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f2c230'/%3E%3Ccircle cx='19' cy='14' r='7' fill='none' stroke='%23151412' stroke-width='2.5' stroke-dasharray='1.5 2.4'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/schibsted-grotesk-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('js'); setTimeout(() => document.documentElement.classList.add('ready'), 3000); }</script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="nav container">
+    <a class="mark" href="#topo">cristian prevot.</a>
+    <nav aria-label="Principal">
+      <a href="#projetos">Projetos</a>
+      <a href="https://github.com/cristianprevot05-web">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="topo" aria-labelledby="titulo">
+      <div class="stage">
+        <div class="disc"></div>
+        <canvas tabindex="0" role="img" aria-label="Globo de pontos girando sobre um círculo amarelo. Arraste para girar, ou use as setas do teclado."></canvas>
+        <p class="hint">Arraste o globo</p>
+      </div>
+      <h1 id="titulo"><span class="ln">antes da</span> <span class="ln">ligação do</span> <span class="ln">cliente.</span></h1>
+      <div class="intro">
+        <p class="lede" data-in>Monitoro a rede de um provedor e escrevo as ferramentas que faltam.</p>
+        <div class="actions" data-in>
+          <a class="btn" href="#projetos">Ver os projetos</a>
+          <a class="link" href="https://github.com/cristianprevot05-web">Ver no GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="lead container" id="projetos" aria-labelledby="central" data-shots>
+      <div class="lead-text">
+        <h2 id="central">Central de Comunicados</h2>
+        <p>Quando a fibra rompe, ela monta o aviso no modelo oficial, passa pela aprovação e publica no Instagram do provedor, na hora ou agendado. Quando a rede volta, um botão monta o “Normalizado” com as mesmas regiões.</p>
+        <div class="toggles" role="group" aria-label="Telas da Central">
+          <button type="button" data-shot aria-pressed="true" data-src="img/central-inicio.jpg" data-alt="Tela inicial da Central de Comunicados: 118 clientes sem internet, status da rede nos últimos 30 dias e o resumo das quedas." data-cap="A tela inicial: quem está sem internet agora e como a rede andou nos últimos 30 dias.">Início</button>
+          <button type="button" data-shot aria-pressed="false" data-src="img/central-aviso.jpg" data-alt="Tela Avisar a queda: tipo Sem conexão escolhido, título Rompimento de fibra óptica e a prévia do post do Instagram ao lado." data-cap="O aviso de queda: os números ficam para a equipe, o post leva só os bairros e o horário.">Aviso de queda</button>
+          <button type="button" data-shot aria-pressed="false" data-src="img/central-celular.jpg" data-fit="contain" data-alt="Prévia no celular do post Rompimento de fibra óptica, com o horário e as regiões afetadas." data-cap="A prévia no celular, do jeito que o post vai sair no Instagram.">No celular</button>
+        </div>
+        <a class="link" href="https://github.com/cristianprevot05-web/central-de-comunicados">Ler o código</a>
+      </div>
+      <figure class="shot lead-shot" data-reveal>
+        <img src="img/central-inicio.jpg" width="1600" height="1000" data-fit="cover" alt="Tela inicial da Central de Comunicados: 118 clientes sem internet, status da rede nos últimos 30 dias e o resumo das quedas.">
+        <figcaption aria-live="polite">A tela inicial: quem está sem internet agora e como a rede andou nos últimos 30 dias.</figcaption>
+      </figure>
+      <ul class="facts">
+        <li>Story com link: na hora marcada o celular avisa, com o link já copiado.</li>
+        <li>Cada pessoa tem o próprio login e só as ferramentas que o administrador liberar.</li>
+        <li>Toda ação fica num registro que ninguém apaga, nem o administrador.</li>
+      </ul>
+    </section>
+
+    <section class="pair container" aria-label="Outros projetos">
+      <article class="item" data-reveal>
+        <a class="shot item-shot" href="https://github.com/cristianprevot05-web/Monitoramento-de-Redes" tabindex="-1" aria-hidden="true">
+          <img src="img/monitoramento-de-redes.png" width="800" height="418" loading="lazy" alt="">
+        </a>
+        <h2>Monitoramento de Redes</h2>
+        <p>Dois painéis no Grafana. Um junta os eventos das OLTs que chegam do Zabbix e separa o que ainda não foi reconhecido. O outro puxa do IXC as ordens de reparo de CTO e avisa quando a mesma caixa ganha uma OS duplicada.</p>
+        <a class="link" href="https://github.com/cristianprevot05-web/Monitoramento-de-Redes">Ler o código</a>
+      </article>
+      <article class="item" data-reveal>
+        <a class="shot item-shot" href="https://github.com/cristianprevot05-web/agente-de-ia" tabindex="-1" aria-hidden="true">
+          <img src="img/sofia.png" width="800" height="376" loading="lazy" alt="">
+        </a>
+        <h2>Sofia, agente de IA do suporte</h2>
+        <p>Faz a triagem das ordens de serviço do IXC e acha a resposta nos manuais da empresa. Roda local no LM Studio com temperatura 0, e as senhas de equipamento vêm de uma tabela fixa, para o modelo nunca inventar uma.</p>
+        <a class="link" href="https://github.com/cristianprevot05-web/agente-de-ia">Ler o código</a>
+      </article>
+    </section>
+
+    <section class="tools container" aria-labelledby="ferramentas">
+      <h2 id="ferramentas">Ferramentas</h2>
+      <ul class="tool-list">
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>TypeScript</li>
+        <li>React</li>
+        <li>Next.js</li>
+        <li>Tailwind</li>
+        <li>Three.js</li>
+        <li>Node.js</li>
+        <li>Supabase</li>
+        <li>PostgreSQL</li>
+        <li>Zabbix</li>
+        <li>Grafana</li>
+        <li>PHP</li>
+        <li>Streamlit</li>
+        <li>Vercel</li>
+        <li>Git</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="container foot-in">
+      <p class="foot-mark">cristian prevot<span>.</span></p>
+      <ul class="foot-links">
+        <li><a href="https://github.com/cristianprevot05-web">GitHub</a></li>
+        <li><a href="#topo">Voltar ao topo</a></li>
+      </ul>
+      <p class="foot-place">Rio de Janeiro</p>
+    </div>
+  </footer>
+</body>
+</html>

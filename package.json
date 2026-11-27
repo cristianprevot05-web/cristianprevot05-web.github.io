@@ -1,0 +1,13 @@
+{
+  "name": "cristianprevot05-web.github.io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2020 --outfile=app.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "gsap": "^3.15.1",
+    "three": "^0.187.0"
+  }
+}
