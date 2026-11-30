@@ -133,7 +133,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   padding-block: calc(var(--hud-h) + 32px) 48px;
 }
 .hero__h { font-size: clamp(58px, 9.6vw, 156px); }
-.ln { display: block; overflow: hidden; padding-top: .12em; margin-top: -.12em; }
+.ln { display: block; overflow: hidden; padding-block: .12em .24em; margin-block: -.12em -.24em; }
 .ln > span { display: inline-block; }
 .u { position: relative; }
 .u__line { position: absolute; left: 0; bottom: -.1em; width: 92%; height: .16em; overflow: visible; }
