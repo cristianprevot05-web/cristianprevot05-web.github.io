@@ -52,7 +52,7 @@ async function start() {
 function heroIn(ascii) {
   const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
   tl.fromTo('.hero__h .ln > span', { yPercent: 105 }, { yPercent: 0, autoAlpha: 1, duration: 1.2, stagger: 0.1 }, 0.1)
-    .fromTo('.u__line path', { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: 'power2.inOut' }, 0.9)
+    .fromTo('.u__line mask path', { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: 'power2.inOut' }, 0.9)
     .fromTo('.hero [data-in]', { y: 18, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, stagger: 0.08, ease: 'power3.out' }, 0.7)
     .fromTo('.note--me', { autoAlpha: 0, y: -10 }, { autoAlpha: 1, y: 0, duration: 0.8, ease: 'back.out(2)' }, 1.6)
     .fromTo('.note--me path', { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.7, ease: 'power2.out' }, 1.8);
